@@ -7,6 +7,6 @@ public class Class1Test {
       
 	@Test
 	public void class1() {
-         Reporter.log("Hooooiiiiii:-Dj(❁´◡`❁)",true); 
+         Reporter.log("Hooooiiiiii:-Dj(❁´◡`❁) I LOVEEEE UU",true); 
 	}
 }
